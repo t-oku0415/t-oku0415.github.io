@@ -23,6 +23,8 @@ h1{font-size:1.6em}h2{margin-top:2em;border-bottom:1px solid #e3e6ea;padding-bot
 <p>リマインダー機能の通知は、端末内で予約されるローカル通知です。通知の内容が外部に送信されることはありません。</p>
 <h3>3-2. センサーとマイク</h3>
 <p>水平器は端末の傾きセンサー（加速度センサー）を、騒音計はマイクを、それぞれ測定中だけ使います。センサーの値や音声を保存・送信することはありません。騒音計は音の大きさを読み取るために一時的な音声データを作りますが、測定を止めると削除します。</p>
+<h3>3-3. 位置情報と天気（水やりリマインダー）</h3>
+<p>水やりリマインダーでは、天気に合わせた水やりの目安を出すために、許可をいただいた場合に限り端末のおおよその位置情報を使います（都道府県を選ぶこともできます）。位置は小数第1位（約10km単位）に丸めたうえで、天気予報サービス Open-Meteo（open-meteo.com）に送り、気温と湿度を取得します。開発者のサーバーには送らず、位置と天気は端末の中にだけ保存されます。</p>
 <h3>4. 情報の削除</h3>
 <p>アプリ内でデータを削除するか、アプリをアンインストールすると、端末内のデータは削除されます。</p>
 <h3>5. お子さまの利用</h3>
@@ -44,6 +46,8 @@ h1{font-size:1.6em}h2{margin-top:2em;border-bottom:1px solid #e3e6ea;padding-bot
 <p>Reminder notifications are local notifications scheduled on your device. Their content is not sent anywhere.</p>
 <h3>3-2. Sensors and microphone</h3>
 <p>Bubble Level uses the motion sensor (accelerometer) and Noise Meter uses the microphone, only while measuring. Sensor readings and audio are never saved or sent. Noise Meter creates temporary audio data to read the sound level and deletes it when you stop measuring.</p>
+<h3>3-3. Location and weather (Plant Water Reminder)</h3>
+<p>Plant Water Reminder uses your device's approximate location, only if you allow it, to tailor watering to the local weather (you can pick a prefecture instead). The location is rounded to one decimal place (about 10 km) and sent to the weather service Open-Meteo (open-meteo.com) to get the temperature and humidity. It is never sent to the developer's servers; the location and weather are stored only on your device.</p>
 <h3>4. Deleting your data</h3>
 <p>Deleting data in the app, or uninstalling the app, removes the data from your device.</p>
 <h3>5. Children</h3>
